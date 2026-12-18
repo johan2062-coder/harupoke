@@ -173,7 +173,9 @@ section{padding:clamp(90px,13vw,160px) 0}
 .crow em s{color:var(--sub);font-weight:600;font-size:.6em;margin-right:8px}
 .crow em.free{color:var(--o)}
 .crow small{font-size:14px;color:var(--sub);word-break:keep-all}
-.crow small.hl{color:var(--o);font-weight:700}
+.crow small.hl{color:var(--o);font-weight:800;font-size:20px;letter-spacing:-.03em}
+.crow em.free{font-size:30px}
+@media(max-width:620px){.crow small.hl{font-size:17px}.crow em.free{font-size:25px}}
 .ct{border-bottom:0;padding:18px 0}
 .ct span:first-child{font-weight:800;font-size:18px}
 .ct b{font-size:34px;font-weight:900;letter-spacing:-.04em;white-space:nowrap}
@@ -497,9 +499,9 @@ const S='안서점 쌍용점 순천향대점 한경대점 오산대역점 하남
 $('chips').innerHTML=S.map((s,i)=>`<span style="transition-delay:${(i*.015).toFixed(3)}s">${s}</span>`).join('');
 
 /* ---------- cost ---------- */
-const C=[['가맹비',1000,'면제','30호점 이후·우리 동네 1호점'],['교육비',500,'','샵인샵은 200만 원'],['보증금',500,'면제','30호점 이후·우리 동네 1호점'],['인테리어',2500,'','평당 170만 원, 15평 기준'],['간판',500,'','직접 시공해도 됩니다'],['주방기기·집기',1300,''],['초도물품',250,''],['오픈 마케팅',300,'전액','본사가 전액 지원']];
+const C=[['가맹비',1000,'면제','30호점 이후·우리 동네 1호점 면제'],['교육비',500,'','샵인샵은 200만 원',1],['보증금',500,'면제','30호점 이후·우리 동네 1호점 면제'],['인테리어',2500,'','평당 170만 원, 15평 기준'],['간판',500,'','직접 시공해도 됩니다'],['주방기기·집기',1300,''],['초도물품',250,''],['오픈 마케팅',300,'전액','본사가 전액 지원']];
 const man=n=>n.toLocaleString('ko-KR');
-$('cost').innerHTML=C.map(c=>`<div class="crow"><span>${c[0]}</span>${c[2]?`<em class="free"><s>${man(c[1])}만</s>0<i>원</i></em>`:`<em>${man(c[1])}<i>만 원</i></em>`}<small class="${c[2]?'hl':''}">${c[3]||''}</small></div>`).join('');
+$('cost').innerHTML=C.map(c=>`<div class="crow"><span>${c[0]}</span>${c[2]?`<em class="free"><s>${man(c[1])}만</s>0<i>원</i></em>`:`<em>${man(c[1])}<i>만 원</i></em>`}<small class="${c[2]||c[4]?'hl':''}">${c[3]||''}</small></div>`).join('');
 const ST=[['상담·조건 확인','예산과 희망 지역 상담'],['상권 분석','점포 개발까지 본사가'],['인테리어 공사','하루포케 표준 디자인'],['점주 교육','공사와 동시에 진행'],['오픈','오픈 마케팅 지원']];
 $('steps').innerHTML=ST.map(s=>`<div><b>${s[0]}</b><span>${s[1]}</span></div>`).join('');
 
