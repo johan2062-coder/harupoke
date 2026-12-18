@@ -498,7 +498,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
 <section id="interior" style="padding-top:0">
   <div class="wrap"><div class="head rv"><div class="en">INTERIOR</div><h2>편안함까지 담은<br>하루포케 인테리어</h2><p>깔끔하고 모던한 디자인이라 혼자 온 손님도 편하게 머뭅니다.</p></div></div>
   <div class="gal rv d1" id="ginter"><img src="img/interior.webp" alt="하루포케 매장 인테리어" loading="lazy"><img src="img/inter/i05.webp" alt="하루포케 매장 인테리어" loading="lazy"><img src="img/inter/i06.webp" alt="하루포케 매장 인테리어" loading="lazy"><img src="img/inter/i08.webp" alt="하루포케 매장 인테리어" loading="lazy"><img src="img/inter/i09.webp" alt="하루포케 매장 인테리어" loading="lazy"></div>
-  <div class="wrap galnav"><span>사진이 자동으로 넘어가요</span><div><button type="button" data-gal="ginter" data-d="-1" aria-label="이전">&larr;</button><button type="button" data-gal="ginter" data-d="1" aria-label="다음">&rarr;</button></div></div>
+  <div class="wrap galnav"><span></span><div><button type="button" data-gal="ginter" data-d="-1" aria-label="이전">&larr;</button><button type="button" data-gal="ginter" data-d="1" aria-label="다음">&rarr;</button></div></div>
 </section>
 <section id="franchise">
   <div class="wrap">
@@ -681,6 +681,7 @@ function count(el,to,suffix,dur){const t0=performance.now();const f=n=>{const k=
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;t.classList.add('in');io.unobserve(t);
   if(t.contains($('cnt')))count($('cnt'),50,'',1600);
   if(t.contains($('mg')))count($('mg'),26.5,'%',1600);
+  if(t.classList.contains('sales'))t.querySelectorAll('b').forEach((b,i)=>{const to=+b.firstChild.nodeValue.replace(/,/g,''),t0=performance.now()+i*180;b.firstChild.nodeValue='0';const f=n=>{const k=reduce?1:cl((n-t0)/1800);b.firstChild.nodeValue=Math.round(to*ease(k)).toLocaleString('ko-KR');if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)});
   if(t.contains($('kmap')))$('kmap').classList.add('in');
   if(t.contains($('clock'))){count($('clock'),60,'',2200)}
   if(t.id==='flow'){[...t.children].forEach((d,i)=>setTimeout(()=>d.classList.add('on'),reduce?0:500+i*650))}
