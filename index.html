@@ -77,8 +77,8 @@ section{padding:clamp(90px,13vw,160px) 0}
 .rv.in{opacity:1;transform:none}
 .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
 
-.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;margin-top:64px;background:var(--line);border-radius:28px;overflow:hidden}
-.pillars div{background:var(--bg);padding:34px 30px}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:64px}
+.pillars div{background:#fff;border-radius:24px;overflow:hidden;padding:34px 30px}
 .pillars b{display:block;font-size:22px;font-weight:800;letter-spacing:-.03em;margin-bottom:10px}
 .pillars span{color:var(--sub);font-size:16px}
 @media(max-width:820px){.pillars{grid-template-columns:minmax(0,1fr)}}
@@ -143,9 +143,11 @@ section{padding:clamp(90px,13vw,160px) 0}
 .split.rev .pic{order:2}
 @media(max-width:820px){.split.rev .pic{order:0}}
 .plus{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-top:30px}
-.plus b{font-size:clamp(84px,11vw,132px);font-weight:900;letter-spacing:-.05em;line-height:1;color:var(--o);white-space:nowrap}
+.plus b{font-size:clamp(68px,8vw,104px);font-weight:900;letter-spacing:-.05em;line-height:1;color:var(--o);white-space:nowrap}
 .plus b i{font-style:normal;font-size:.55em;margin-left:.04em}
-.plus span{font-size:19px;font-weight:700}
+.plus span{font-size:clamp(22px,2.4vw,30px);font-weight:800;letter-spacing:-.03em}
+.figs.one span{white-space:nowrap;font-size:18px;color:var(--ink);font-weight:600}
+@media(max-width:560px){.figs.one span{font-size:16px}}
 /* reviews */
 .wide{margin-top:44px;border-radius:32px;overflow:hidden;aspect-ratio:16/7.5;background:var(--bg2)}
 .wide img{width:100%;height:100%;object-fit:cover}
@@ -164,16 +166,17 @@ section{padding:clamp(90px,13vw,160px) 0}
 @media(hover:none){.galnav div{display:none}}
 /* ops cells */
 .sub,.minute .sub{margin-top:clamp(100px,12vw,150px)}
-.cells{display:grid;grid-template-columns:repeat(var(--c,3),minmax(0,1fr));gap:2px;background:var(--line);border-radius:28px;overflow:hidden;margin-top:40px;text-align:left}
-.cells div{background:var(--bg);padding:28px 26px}
+.cells{display:grid;grid-template-columns:repeat(var(--c,3),minmax(0,1fr));gap:12px;margin-top:40px;text-align:left}
+.cells div{background:#fff;border-radius:22px;padding:28px 26px}
 .cells b{display:block;font-size:21px;letter-spacing:-.03em;margin-bottom:6px}
 .cells .en{display:block;margin-bottom:8px;font-size:12px}
 .cells span{color:var(--sub);font-size:15px}
 @media(max-width:820px){.cells{grid-template-columns:minmax(0,1fr)}.cells.c4{grid-template-columns:repeat(2,minmax(0,1fr))}.cells div{padding:22px 20px}.cells b{font-size:19px}}
 /* sales */
 .sales{margin-top:44px;border-top:2px solid var(--ink);max-width:880px}
-.sales div{display:grid;grid-template-columns:5em minmax(0,1fr) auto;align-items:baseline;gap:20px;padding:22px 0;border-bottom:1px solid var(--line)}
-.sales small{font-size:19px;font-weight:800}
+.sales div{display:grid;grid-template-columns:7.2em minmax(0,1fr) auto;align-items:baseline;gap:20px;padding:22px 0;border-bottom:1px solid var(--line)}
+.sales small{font-size:19px;font-weight:800;white-space:nowrap}
+@media(max-width:620px){.sales small{font-size:16px}}
 .sales b{font-size:clamp(46px,7vw,78px);font-weight:900;letter-spacing:-.05em;line-height:1;color:var(--g);white-space:nowrap;font-variant-numeric:tabular-nums}
 .sales b i{font-style:normal;font-size:.5em;margin-left:.06em;letter-spacing:-.03em}
 .sales span{font-size:14px;color:var(--sub);font-variant-numeric:tabular-nums}
@@ -190,46 +193,70 @@ section{padding:clamp(90px,13vw,160px) 0}
 .pnl .res em{font-size:34px;font-weight:900}
 .pnl .res small{font-size:21px;font-weight:900}
 @media(max-width:620px){.pnl div{gap:12px;grid-template-columns:minmax(0,1fr) auto 3.4em}.pnl em{font-size:20px}.pnl small{font-size:14px}.pnl .res em{font-size:27px}.pnl .res small{font-size:17px}.pnl span{font-size:16px}.pnl .res span{font-size:17px}}
-.solo{display:flex;align-items:center;gap:22px;margin-top:36px;background:var(--bg);border-radius:28px;padding:24px 30px;max-width:880px}
-.solo b{font-size:clamp(50px,6vw,64px);font-weight:900;color:var(--g);letter-spacing:-.05em;line-height:1;white-space:nowrap}
-.solo span{font-size:17px;font-weight:600}
+.solo{display:flex;align-items:center;gap:22px;margin-top:36px;background:#fff;border-radius:28px;padding:24px 30px;max-width:880px}
+.solo b{flex:none;font-size:clamp(42px,4.6vw,54px);font-weight:900;color:var(--g);letter-spacing:-.05em;line-height:1;white-space:nowrap}
+.solo span{font-size:clamp(17px,1.8vw,21px);font-weight:700;letter-spacing:-.02em}
 .solo span em{font-style:normal;color:var(--o);font-weight:800}
-@media(max-width:560px){.solo{padding:20px 22px;gap:16px}.solo span{font-size:15px}}
+@media(max-width:560px){.solo{flex-direction:column;align-items:flex-start;padding:22px 22px 24px;gap:10px}}
 /* know-how stepper */
-#know{height:420vh;padding:0;position:relative;background:var(--bg2)}
-.kstage{position:sticky;top:0;height:100vh;height:100svh;display:flex;align-items:center;overflow:hidden}
-.kin{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(30px,5vw,80px);align-items:center;width:100%}
+#know{height:420vh;padding:0;position:relative}
+.kstage{position:sticky;top:0;height:100vh;height:100svh;display:flex;flex-direction:column;justify-content:flex-start;padding-top:calc(64px + 5vh)!important;gap:clamp(22px,3.5vh,40px);overflow:hidden}
+.khead{width:100%}
+.khead .sh{font-size:clamp(26px,3.4vw,42px)}
+.kin{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,80px);align-items:center;width:100%}
 .kpic{position:relative;aspect-ratio:715/480;border-radius:28px;overflow:hidden;background:var(--line)}
 .kpic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .8s,transform 1.4s cubic-bezier(.2,.8,.2,1)}
 .kpic img.on{opacity:1;transform:none}
 .ktop{font-size:15px;font-weight:700;color:var(--sub)}
-.karts{display:grid;margin-top:18px}
+.karts{display:grid}
 .karts article{grid-area:1/1;opacity:0;transform:translateY(24px);transition:opacity .6s,transform .8s cubic-bezier(.2,.8,.2,1);visibility:hidden}
 .karts article.on{opacity:1;transform:none;visibility:visible}
-.karts h2{font-size:clamp(28px,3.4vw,42px);margin-top:10px}
+.karts h2{font-size:clamp(24px,2.9vw,36px);margin-top:10px}
 .karts p{color:var(--sub);font-size:17px;margin:16px 0 0}
 .kbar{display:flex;gap:6px;margin-top:30px;max-width:320px}
 .kbar i{height:4px;flex:1;border-radius:2px;background:var(--line);transition:background .4s}
 .kbar i.on{background:var(--o)}
-@media(max-width:820px){.kin{grid-template-columns:minmax(0,1fr);gap:20px;padding-top:44px}.kpic{border-radius:22px}.karts p{font-size:16px;margin-top:12px}.kbar{margin-top:20px}}
+@media(max-width:820px){.kin{grid-template-columns:minmax(0,1fr);gap:20px}.kpic{border-radius:22px}.karts p{font-size:16px;margin-top:12px}.kbar{margin-top:20px}}
 /* stores */
 .stores{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(36px,6vw,90px);align-items:start}
 .big{white-space:nowrap;font-size:clamp(110px,15vw,190px);font-weight:900;letter-spacing:-.06em;line-height:.9;color:var(--g)}
 .big small{font-size:.5em;letter-spacing:-.04em;margin-left:.04em}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips span{padding:8px 14px;border-radius:99px;background:#fff;font-size:14px;font-weight:600;box-shadow:0 1px 0 var(--line);opacity:0;transform:scale(.9);transition:.45s cubic-bezier(.2,.8,.2,1)}
-.chips.in span{opacity:1;transform:none}
+.chips{margin-top:20px}
+.chips span{padding:8px 14px;border-radius:99px;background:#fff;font-size:14px;font-weight:600;box-shadow:0 1px 0 var(--line)}
+.stores{align-items:center}
+.mapbox{display:flex;justify-content:center}
+.kmap{width:100%;max-width:520px;max-height:min(84vh,680px);height:auto;overflow:visible}
+.kmap .d{fill:#DDD4C2}
+.kmap .h,.kmap .s{fill:#DDD4C2;transition:fill .7s}
+.kmap.in .h{fill:#F1B79F}
+.kmap.in .s{fill:var(--o)}
+.kmap .p{fill:none;stroke:var(--o);stroke-width:1.4;opacity:0;transform-box:fill-box;transform-origin:center}
+.kmap.in .p{animation:ping 2.8s ease-out infinite}
+@keyframes ping{0%{opacity:.7;transform:scale(.6)}100%{opacity:0;transform:scale(3.2)}}
+.regions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:34px;max-width:420px}
+.regions div{background:#fff;border-radius:18px;padding:16px 20px;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.regions b{font-size:15px;color:var(--sub);font-weight:700;white-space:nowrap}
+.regions span{font-size:26px;font-weight:900;color:var(--g);letter-spacing:-.04em;white-space:nowrap}
+.regions span i{font-style:normal;font-size:.6em;margin-left:1px}
+.all{margin-top:40px;border-top:1px solid var(--line);padding-top:18px}
+.all summary{cursor:pointer;font-weight:700;color:var(--sub);min-height:44px;display:flex;align-items:center;list-style:none}
+.all summary::-webkit-details-marker{display:none}
+.all summary::after{content:"+";margin-left:8px;font-size:20px;color:var(--o)}
+.all[open] summary::after{content:"\2212"}
+@media(prefers-reduced-motion:reduce){.kmap.in .p{animation:none}}
 @media(max-width:820px){.stores{grid-template-columns:minmax(0,1fr)}}
 
 /* franchise */
-.win{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;margin-top:56px;background:var(--line);border-radius:28px;overflow:hidden}
-.win div{background:#fff;padding:30px 28px;display:flex;flex-direction:column;gap:4px}
+.ln2{display:inline-block}
+.win{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:56px;max-width:880px}
+.win div{background:#fff;border-radius:24px;padding:28px 28px 26px;display:flex;flex-direction:column;gap:4px}
 .win small{color:var(--o);font-weight:800;font-size:14px}
-.win b{display:block;font-size:clamp(40px,5vw,60px);font-weight:900;letter-spacing:-.05em;line-height:1.1;color:var(--g);white-space:nowrap}
+.win b{display:block;font-size:clamp(36px,4.2vw,50px);font-weight:900;letter-spacing:-.05em;line-height:1.1;color:var(--g);white-space:nowrap}
 .win b i{font-style:normal;font-size:.68em;letter-spacing:-.04em;margin-left:.06em}
 .win span{color:var(--sub);font-size:14px;word-break:keep-all}
 @media(max-width:820px){.win{grid-template-columns:minmax(0,1fr)}}
-.ctable{margin-top:24px;background:#fff;border-radius:28px;padding:8px 32px;max-width:880px}
+.ctable{margin-top:12px;background:#fff;border-radius:28px;padding:8px 32px;max-width:880px}
 .ch,.crow,.ct{display:grid;grid-template-columns:8.5em 9.5em minmax(0,1fr);align-items:center;gap:28px;padding:12px 0;border-bottom:1px solid var(--line)}
 .ch{font-size:13px;font-weight:700;color:var(--sub);padding:12px 0}
 .ch span:nth-child(2),.crow em,.ct b{text-align:right}
@@ -247,7 +274,7 @@ section{padding:clamp(90px,13vw,160px) 0}
 .ct b{font-size:34px;font-weight:900;letter-spacing:-.04em;white-space:nowrap}
 .ct span:last-child{font-size:13px;color:var(--sub);word-break:keep-all}
 @media(max-width:620px){.ctable{padding:6px 18px}.ch{display:none}.crow,.ct{grid-template-columns:minmax(0,1fr) auto;gap:2px 12px}.crow small,.ct span:last-child{grid-column:1/-1}.crow em{font-size:21px}.ct b{font-size:28px}}
-.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:56px;position:relative}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:56px;position:relative;max-width:880px}
 .steps div{padding:22px 14px 0 0;border-top:2px solid var(--line);position:relative}
 .steps div::before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--g)}
 .steps b{display:block;font-size:17px;letter-spacing:-.03em}
@@ -359,16 +386,16 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
   </div>
 </section>
 
-<section id="bias" style="background:var(--bg2)">
+<section id="bias">
   <div class="wrap split rev">
     <div class="pic rv"><img src="img/bowl40.webp" alt="토핑을 가득 올린 연어 포케" loading="lazy"></div>
     <div class="rv d1">
       <div class="en">NO MORE BIAS</div>
       <h2 class="sh" style="margin-top:14px">다이어트식은 맛없다는<br>편견을 깨다</h2>
       <div class="plus"><b>40<i>%</i></b><span>타사 대비 토핑 증량</span></div>
-      <div class="figs">
-        <div><b>맛</b><span>3년간 실제 주문과 재구매로<br>검증된 맛만 남겼습니다</span></div>
-        <div><b>양</b><span>배부름보다 중요한 건<br>다시 찾게 만드는 만족도</span></div>
+      <div class="figs one">
+        <div><b>맛</b><span>3년간 재구매로 검증된 맛</span></div>
+        <div><b>양</b><span>다시 찾게 만드는 넉넉한 양</span></div>
       </div>
     </div>
   </div>
@@ -392,7 +419,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
   </div>
 </section>
 
-<section id="fresh" style="background:var(--bg2)">
+<section id="fresh">
   <div class="wrap split">
     <div class="pic rv"><img id="freshImg" src="img/farm.webp" alt="스마트팜에서 자라는 채소" loading="lazy"></div>
     <div class="rv d1">
@@ -426,13 +453,13 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
   </div>
 </section>
 
-<section id="profit" style="background:#fff">
+<section id="profit">
   <div class="wrap">
     <div class="head rv"><div class="en">REAL SALES</div><h2>말뿐인 브랜드가<br>아닙니다</h2><p>수원아주대점의 실제 월 매출입니다. 점주의 경험으로 증명된 숫자예요.</p></div>
     <div class="sales rv d1">
-      <div><small>11월</small><b>5,635<i>만 원</i></b><span>56,349,876원</span></div>
-      <div><small>12월</small><b>5,372<i>만 원</i></b><span>53,720,440원</span></div>
-      <div><small>1월</small><b>4,977<i>만 원</i></b><span>49,774,980원</span></div>
+      <div><small>2025년 11월</small><b>5,635<i>만 원</i></b><span>56,349,876원</span></div>
+      <div><small>2025년 12월</small><b>5,372<i>만 원</i></b><span>53,720,440원</span></div>
+      <div><small>2026년 1월</small><b>4,977<i>만 원</i></b><span>49,774,980원</span></div>
     </div>
     <div class="sub head rv"><div class="en">PROFIT</div><h2 style="margin-top:14px">월 매출 4,800만 원일 때<br>남는 돈</h2></div>
     <div class="margin rv d1" style="margin-top:28px"><b id="mg">0%</b><span>영업이익률 · 월 1,271만 원</span></div>
@@ -444,10 +471,10 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
 
 <section id="know" aria-label="하루포케 노하우 4가지">
   <div class="kstage">
+    <div class="wrap khead"><div class="en">KNOW-HOW</div><h2 class="sh" style="margin-top:12px">하루포케만의 노하우 4가지</h2></div>
     <div class="wrap kin">
       <div class="kpic"><img src="img/know/k1.webp" alt="연어 포케" class="on"><img src="img/know/k2.webp" alt="하루포케 메뉴가 차려진 테이블"><img src="img/know/k3.webp" alt="덮밥, 음료, 타코"><img src="img/know/k4.webp" alt="하루포케 매장 내부"></div>
       <div>
-        <div class="ktop">하루포케만의 노하우 4가지</div>
         <div class="karts"><article class="on"><div class="en">KNOW-HOW 01</div><h2>3년간 고객이 선택한,<br>끝까지 남은 메뉴</h2><p>수백 번의 테스트보다 실제 주문과 재구매로 검증했습니다. 고객이 다시 찾은 메뉴만 남겼습니다.</p></article><article><div class="en">KNOW-HOW 02</div><h2>가맹이 늘수록<br>점주에게 돌아가는 구조</h2><p>명문 체대 출신, 피트니스 대회 수상 경력의 대표가 직접 설계하고 3년간 검증했습니다.</p></article><article><div class="en">KNOW-HOW 03</div><h2>오픈이 끝이 아닌,<br>본사의 밀착 관리</h2><p>고객 니즈와 판매 데이터로 메뉴를 다듬고 신메뉴를 개발합니다. 빠르게 바뀌는 시장에 맞춰 함께 운영합니다.</p></article><article><div class="en">KNOW-HOW 04</div><h2>얼굴을 숨기지 않는<br>책임 경영</h2><p>체대 출신과 경찰 공무원 출신, 두 대표가 실명을 걸고 점주와 직접 소통합니다. 사업은 결국 사람이 하는 일이니까요.</p></article></div>
         <div class="kbar"><i class="on"></i><i></i><i></i><i></i></div>
       </div>
@@ -461,19 +488,21 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
       <div class="en">STORES</div>
       <div class="big" id="cnt" style="margin-top:18px">0<small>개 지점</small></div>
       <p style="color:var(--sub);font-size:18px;margin-top:20px">2026년 10월 기준 오픈 완료.<br>하루포케는 지금도 전국으로 확장 중입니다.</p>
+      <div class="regions"><div><b>수도권</b><span id="rg0"></span></div><div><b>충청</b><span id="rg1"></span></div><div><b>영남·호남</b><span id="rg2"></span></div><div><b>제주·강원</b><span id="rg3"></span></div></div>
     </div>
-    <div class="chips rv d1" id="chips"></div>
+    <div class="mapbox rv d1"><svg id="kmap" class="kmap" role="img" aria-label="전국 하루포케 50개 지점 위치"></svg></div>
   </div>
+  <div class="wrap"><details class="all"><summary>전체 지점 보기</summary><div class="chips" id="chips"></div></details></div>
 </section>
 
 <section id="interior" style="padding-top:0">
   <div class="wrap"><div class="head rv"><div class="en">INTERIOR</div><h2>편안함까지 담은<br>하루포케 인테리어</h2><p>깔끔하고 모던한 디자인이라 혼자 온 손님도 편하게 머뭅니다.</p></div></div>
   <div class="gal rv d1" id="ginter"><img src="img/interior.webp" alt="하루포케 매장 인테리어" loading="lazy"><img src="img/inter/i05.webp" alt="하루포케 매장 인테리어" loading="lazy"><img src="img/inter/i06.webp" alt="하루포케 매장 인테리어" loading="lazy"><img src="img/inter/i08.webp" alt="하루포케 매장 인테리어" loading="lazy"><img src="img/inter/i09.webp" alt="하루포케 매장 인테리어" loading="lazy"></div>
-  <div class="wrap galnav"><span>옆으로 넘겨 보세요</span><div><button type="button" data-gal="ginter" data-d="-1" aria-label="이전">&larr;</button><button type="button" data-gal="ginter" data-d="1" aria-label="다음">&rarr;</button></div></div>
+  <div class="wrap galnav"><span>사진이 자동으로 넘어가요</span><div><button type="button" data-gal="ginter" data-d="-1" aria-label="이전">&larr;</button><button type="button" data-gal="ginter" data-d="1" aria-label="다음">&rarr;</button></div></div>
 </section>
-<section id="franchise" style="background:var(--bg2)">
+<section id="franchise">
   <div class="wrap">
-    <div class="head rv"><div class="en">FRANCHISE</div><h2>적게 들이고,<br>빨리 돌려받으세요</h2><p>가맹비와 보증금, 오픈 마케팅비는 본사가 덜어 드립니다. 남은 비용은 무이자로 나눠 내고, 세무기장도 1년간 맡겨 주세요.</p></div>
+    <div class="head rv"><div class="en">FRANCHISE</div><h2>적게 들이고,<br>빨리 돌려받으세요</h2><p><span class="ln2">가맹비·보증금·오픈 마케팅비는 본사가 덜어 드립니다.</span> <span class="ln2">남은 비용은 무이자 할부로, 세무기장은 1년 무료로.</span></p></div>
     <div class="win rv d1">
       <div><small>창업비 회수</small><b>약 4<i>개월</i></b><span>월 영업이익 1,271만 원 기준 단순 계산</span></div>
       <div><small>본사 지원·면제</small><b>최대 1,800<i>만 원</i></b><span>가맹비·보증금·오픈 마케팅비</span></div>
@@ -617,11 +646,29 @@ function know_(){const r=kn.getBoundingClientRect(),H=kn.offsetHeight-innerHeigh
 addEventListener('scroll',know_,{passive:true});
 
 /* ---------- galleries ---------- */
+{const g=$('ginter');let hold=0,vis=false;
+ new IntersectionObserver(e=>vis=e[0].isIntersecting,{threshold:.4}).observe(g);
+ ['pointerdown','wheel','touchstart','mouseenter'].forEach(ev=>g.addEventListener(ev,()=>hold=Date.now(),{passive:true}));
+ if(!reduce)setInterval(()=>{if(!vis||document.hidden||Date.now()-hold<6000)return;const w=g.firstElementChild.offsetWidth+14;const end=g.scrollLeft+g.clientWidth>=g.scrollWidth-4;g.scrollTo({left:end?0:g.scrollLeft+w,behavior:'smooth'})},3200);
+ document.querySelectorAll('[data-gal=ginter]').forEach(b=>b.addEventListener('click',()=>hold=Date.now()));}
 document.querySelectorAll('[data-gal]').forEach(b=>b.addEventListener('click',()=>{const g=$(b.dataset.gal);g.scrollBy({left:(g.firstElementChild.offsetWidth+14)*(+b.dataset.d),behavior:reduce?'auto':'smooth'})}));
 
 /* ---------- stores (공식 공지 이미지 기준 50곳) ---------- */
 const S='안서점 쌍용점 순천향대점 한경대점 오산대역점 하남미사점 천안두정점 인천논곡점 동탄라스플로레스점 천안성환점 용인기흥점 신촌이대점 평택용죽점 청담점 송파NC백화점점 용인역북점 안성중앙대점 수원아주대점 수원망포점 과천1호점 청주율량점 호원점 용현민락점 서산예천점 청주테크노폴리스점 울산화정점 대구남산대신점 고덕자이점 인덕원점 광주효천지구점 용인김량장점 별가람역점 고양향동점 남위례역점 쌍촌점 거제중곡점 수원호매실점 전북고창점 광주운남점 춘천강북점 경북구미점 건대본점 아산월천점 대구침산점 용인신갈점 대구달서구점 제주대정점 제주외도점 제주삼화점 대전은행점'.split(' ');
-$('chips').innerHTML=S.map((s,i)=>`<span style="transition-delay:${(i*.015).toFixed(3)}s">${s}</span>`).join('');
+$('chips').innerHTML=S.map(s=>`<span>${s}</span>`).join('');
+const MAP={"rows":["00000000000000000000000000000100000000000000","00000000000000000000000000000100000000000000","00000000000000000000000000001110000000000000","00000000000000000000000000011110000000000000","00000000000000011111111111111111000000000000","00000000000001111111111111111111000000000000","00000000000111111111111111111111000000000000","00000000000111111111111111111111100000000000","00000000000011111111111111111111100000000000","00000000001111111111111111111111110000000000","00000000011111111111111111111111111000000000","00000000011111111111111111111111111100000000","00001111011111111111111111111111111100000000","00000111111111111111111111111111111110000000","00000011111111111111111111111111111111000000","00000000111111111111111111111111111111000000","00000011111111111111111111111111111111100000","00000010011111111111111111111111111111100000","00000000011111111111111111111111111111110000","00000000001111111111111111111111111111111000","00000000111111111111111111111111111111111000","00000000011111111111111111111111111111111000","00000000001111111111111111111111111111111100","00000001100111111111111111111111111111111100","00000011111111111111111111111111111111111100","00001011111111111111111111111111111111111100","00011111111111111111111111111111111111111100","00011111111111111111111111111111111111111100","00010111111111111111111111111111111111111100","00000101111111111111111111111111111111111100","00000101111111111111111111111111111111111100","00000111111111111111111111111111111111111100","00000001111111111111111111111111111111111100","00000000111111111111111111111111111111111000","00000000111111111111111111111111111111111000","00000000111111111111111111111111111111111000","00000000111111111111111111111111111111111100","00000000011111111111111111111111111111111101","00000000011111111111111111111111111111111111","00000000111111111111111111111111111111111110","00000000001111111111111111111111111111111110","00000000011111111111111111111111111111111110","00000000011111111111111111111111111111111110","00000001111111111111111111111111111111111100","00000001111111111111111111111111111111111100","00000001111111111111111111111111111111111100","00000001111111111111111111111111111111111000","00000011111111111111111111111111111111111000","00000011111111111111111111111111111111110000","00000111111111111111111111111111111111110000","00000111111111111111111111111111111111100000","00101111111111111111111111111111011111000000","00011011111111111111111111111110000010000000","00011111111111111111111101111110100000000000","00100111111111111111111101101101110000000000","00100111111111111111110101010111110000000000","11110011111111111100110111000001100000000000","11110111111111111100101000000000000000000000","00010111111111001110001000000000000000000000","00101111111110011110000000000000000000000000","00001101111110001110001000000000000000000000","00011101110100010001000000000000000000000000","00010001110010000000000000000000000000000000","00100000000000000000000000000000000000000000","00000000100000000000000000000000000000000000","00000000110000000000000000000000000000000000","00000000000000000000000000000000000000000000","00000000000000000000000000000000000000000000","00000000000000000000000000000000000000000000","00000000011000000000000000000000000000000000","00000011111110000000000000000000000000000000","00001111111100000000000000000000000000000000","00001111111100000000000000000000000000000000","00011111110000000000000000000000000000000000","00001000000000000000000000000000000000000000"],"s":[["안서점",26,15],["쌍용점",26,14],["순천향대점",27,12],["한경대점",23,16],["오산대역점",21,14],["하남미사점",15,15],["천안두정점",26,14],["인천논곡점",17,10],["동탄라스플로레스점",20,14],["천안성환점",25,14],["용인기흥점",19,14],["신촌이대점",15,12],["평택용죽점",23,14],["청담점",16,13],["송파NC백화점점",16,14],["용인역북점",20,15],["안성중앙대점",23,16],["수원아주대점",19,13],["수원망포점",20,13],["과천1호점",17,13],["청주율량점",28,19],["호원점",13,13],["용현민락점",12,14],["서산예천점",26,6],["청주테크노폴리스점",28,17],["울산화정점",45,41],["대구남산대신점",40,31],["고덕자이점",15,15],["인덕원점",17,13],["광주효천지구점",51,11],["용인김량장점",20,15],["별가람역점",13,15],["고양향동점",14,12],["남위례역점",16,14],["쌍촌점",50,11],["거제중곡점",54,32],["수원호매실점",19,12],["전북고창점",46,9],["광주운남점",50,11],["춘천강북점",10,21],["경북구미점",36,29],["건대본점",15,14],["아산월천점",26,14],["대구침산점",40,31],["용인신갈점",19,14],["대구달서구점",40,31],["제주대정점",74,4],["제주외도점",70,6],["제주삼화점",70,8],["대전은행점",33,18]]};
+{const R=MAP.rows,W=R[0].length,H=R.length,C=10,st={},halo={};
+ MAP.s.forEach(([n,r,c],i)=>{const k=r+'_'+c;(st[k]=st[k]||{n:[],i}).n.push(n)});
+ Object.entries(st).forEach(([k,v])=>{const [r,c]=k.split('_').map(Number);for(let dr=-2;dr<=2;dr++)for(let dc=-2;dc<=2;dc++){const d=Math.hypot(dr,dc);if(d>0&&d<=1.5){const kk=(r+dr)+'_'+(c+dc);if(!st[kk]&&R[r+dr]?.[c+dc]==='1'&&!(kk in halo))halo[kk]=v.i}}});
+ let out='',pings='';
+ R.forEach((row,r)=>{for(let c=0;c<W;c++){if(row[c]!=='1')continue;const k=r+'_'+c,x=c*C+5,y=r*C+5;
+   if(st[k]){const v=st[k],dl=(v.i*.04).toFixed(2);out+=`<circle class="s" cx="${x}" cy="${y}" r="4" style="transition-delay:${dl}s"><title>${v.n.join(', ')}</title></circle>`;pings+=`<circle class="p" cx="${x}" cy="${y}" r="4" style="animation-delay:${(1.2+(v.i*.37)%2.8).toFixed(2)}s"/>`}
+   else if(k in halo)out+=`<circle class="h" cx="${x}" cy="${y}" r="3.3" style="transition-delay:${(halo[k]*.04+.2).toFixed(2)}s"/>`;
+   else out+=`<circle class="d" cx="${x}" cy="${y}" r="3.1"/>`}});
+ const m=$('kmap');m.setAttribute('viewBox',`0 0 ${W*C} ${H*C}`);m.innerHTML=out+pings;
+ const RG=[0,0,0,0];MAP.s.forEach(([n,r,c])=>{RG[/^(제주|춘천)/.test(n)?3:/^(천안|안서|쌍용|순천향|서산|청주|대전|아산)/.test(n)?1:/^(울산|대구|광주|거제|전북|경북|쌍촌)/.test(n)?2:0]++});
+ RG.forEach((v,i)=>$('rg'+i).innerHTML=v+'<i>곳</i>');}
+
 
 /* ---------- cost ---------- */
 const C=[['가맹비',1000,'면제','30호점 이후·우리 동네 1호점 면제'],['교육비',500,'','샵인샵은 200만 원',1],['보증금',500,'면제','30호점 이후·우리 동네 1호점 면제'],['인테리어',2500,'','평당 170만 원, 15평 기준'],['간판',500,'','직접 시공해도 됩니다'],['주방기기·집기',1300,''],['초도물품',250,''],['오픈 마케팅',300,'전액','배달앱 광고·수수료·쿠폰 지원']];
@@ -634,7 +681,7 @@ function count(el,to,suffix,dur){const t0=performance.now();const f=n=>{const k=
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;t.classList.add('in');io.unobserve(t);
   if(t.contains($('cnt')))count($('cnt'),50,'',1600);
   if(t.contains($('mg')))count($('mg'),26.5,'%',1600);
-  if(t.id==='chips')t.classList.add('in');
+  if(t.contains($('kmap')))$('kmap').classList.add('in');
   if(t.contains($('clock'))){count($('clock'),60,'',2200)}
   if(t.id==='flow'){[...t.children].forEach((d,i)=>setTimeout(()=>d.classList.add('on'),reduce?0:500+i*650))}
 }),{threshold:.25});
