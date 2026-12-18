@@ -129,20 +129,89 @@ section{padding:clamp(90px,13vw,160px) 0}
 @media(max-width:560px){.flow{grid-template-columns:minmax(0,1fr)}}
 
 /* P&L */
-.pl{margin-top:56px;display:flex;flex-direction:column;gap:14px}
-.plbar{display:flex;height:64px;border-radius:18px;overflow:hidden;background:var(--bg2)}
-.plbar i{display:block;height:100%;width:0;transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
-.plrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 20px}
-.legend{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 22px;margin-top:10px}
-.legend div{display:flex;gap:10px;align-items:baseline;font-size:15px;color:var(--sub)}
-.legend i{width:10px;height:10px;border-radius:3px;flex:none;transform:translateY(-1px)}
-.legend b{color:var(--ink);font-variant-numeric:tabular-nums}
 .margin{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;margin-top:40px}
 .margin b{font-size:clamp(72px,12vw,140px);font-weight:900;letter-spacing:-.05em;color:var(--o);line-height:1}
 .margin span{color:var(--sub);font-size:18px}
 .note{font-size:13px;color:var(--sub);margin-top:22px}
-@media(max-width:620px){.legend{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
+
+/* why photos */
+.pillars.ph div{padding:0;display:flex;flex-direction:column}
+.pillars.ph img{width:100%;aspect-ratio:410/150;object-fit:cover}
+.pillars.ph p{margin:0;padding:26px 28px 30px}
+/* bias */
+.split.rev .pic{order:2}
+@media(max-width:820px){.split.rev .pic{order:0}}
+.plus{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-top:30px}
+.plus b{font-size:clamp(84px,11vw,132px);font-weight:900;letter-spacing:-.05em;line-height:1;color:var(--o);white-space:nowrap}
+.plus b i{font-style:normal;font-size:.55em;margin-left:.04em}
+.plus span{font-size:19px;font-weight:700}
+/* reviews */
+.wide{margin-top:44px;border-radius:32px;overflow:hidden;aspect-ratio:16/7.5;background:var(--bg2)}
+.wide img{width:100%;height:100%;object-fit:cover}
+.quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+.quotes q{display:block;background:#fff;border-radius:24px;padding:26px 26px 28px;font-size:20px;font-weight:700;letter-spacing:-.03em;line-height:1.4;quotes:none}
+.quotes q::before{content:"\201C";display:block;font-size:46px;font-weight:900;line-height:.7;color:var(--o);margin-bottom:6px}
+@media(max-width:820px){.quotes{grid-template-columns:minmax(0,1fr);gap:10px}.quotes q{padding:20px 22px;font-size:18px}.wide{aspect-ratio:4/3}}
+/* galleries */
+.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:0 max(22px,calc((100vw - 1200px)/2 + 22px));scroll-padding:0 max(22px,calc((100vw - 1200px)/2 + 22px));margin-top:44px;overscroll-behavior-x:contain}
+.gal::-webkit-scrollbar{display:none}
+.gal img{flex:none;width:min(82vw,860px);aspect-ratio:79/50;object-fit:cover;border-radius:28px;scroll-snap-align:start;background:var(--bg2)}
+.gal.posters img{width:min(42vw,230px);aspect-ratio:254/428;border-radius:16px}
+.galnav{display:flex;gap:8px;align-items:center;justify-content:space-between;margin-top:18px;color:var(--sub);font-size:14px;font-weight:600}
+.galnav div{display:flex;gap:8px}
+.galnav button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:18px;font-weight:800;color:var(--ink)}
+@media(hover:none){.galnav div{display:none}}
+/* ops cells */
+.sub,.minute .sub{margin-top:clamp(100px,12vw,150px)}
+.cells{display:grid;grid-template-columns:repeat(var(--c,3),minmax(0,1fr));gap:2px;background:var(--line);border-radius:28px;overflow:hidden;margin-top:40px;text-align:left}
+.cells div{background:var(--bg);padding:28px 26px}
+.cells b{display:block;font-size:21px;letter-spacing:-.03em;margin-bottom:6px}
+.cells .en{display:block;margin-bottom:8px;font-size:12px}
+.cells span{color:var(--sub);font-size:15px}
+@media(max-width:820px){.cells{grid-template-columns:minmax(0,1fr)}.cells.c4{grid-template-columns:repeat(2,minmax(0,1fr))}.cells div{padding:22px 20px}.cells b{font-size:19px}}
+/* sales */
+.sales{margin-top:44px;border-top:2px solid var(--ink);max-width:880px}
+.sales div{display:grid;grid-template-columns:5em minmax(0,1fr) auto;align-items:baseline;gap:20px;padding:22px 0;border-bottom:1px solid var(--line)}
+.sales small{font-size:19px;font-weight:800}
+.sales b{font-size:clamp(46px,7vw,78px);font-weight:900;letter-spacing:-.05em;line-height:1;color:var(--g);white-space:nowrap;font-variant-numeric:tabular-nums}
+.sales b i{font-style:normal;font-size:.5em;margin-left:.06em;letter-spacing:-.03em}
+.sales span{font-size:14px;color:var(--sub);font-variant-numeric:tabular-nums}
+@media(max-width:620px){.sales div{grid-template-columns:auto minmax(0,1fr);gap:4px 16px;padding:18px 0}.sales b{text-align:right}.sales span{grid-column:1/-1;text-align:right}}
+.pnl{margin-top:30px;max-width:880px;border-top:2px solid var(--ink)}
+.pnl div{display:grid;grid-template-columns:minmax(0,1fr) auto 4.2em;gap:20px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+.pnl span{font-weight:700;font-size:17px}
+.pnl em{font-style:normal;font-weight:800;font-size:23px;letter-spacing:-.03em;text-align:right;white-space:nowrap}
+.pnl em i{font-style:normal;font-size:.72em;margin-left:1px}
+.pnl small{text-align:right;color:var(--sub);font-weight:700;font-size:16px;white-space:nowrap}
+.pnl .res{border-bottom:0;padding:20px 0}
+.pnl .res span,.pnl .res em,.pnl .res small{color:var(--o)}
+.pnl .res span{font-size:19px;font-weight:800}
+.pnl .res em{font-size:34px;font-weight:900}
+.pnl .res small{font-size:21px;font-weight:900}
+@media(max-width:620px){.pnl div{gap:12px;grid-template-columns:minmax(0,1fr) auto 3.4em}.pnl em{font-size:20px}.pnl small{font-size:14px}.pnl .res em{font-size:27px}.pnl .res small{font-size:17px}.pnl span{font-size:16px}.pnl .res span{font-size:17px}}
+.solo{display:flex;align-items:center;gap:22px;margin-top:36px;background:var(--bg);border-radius:28px;padding:24px 30px;max-width:880px}
+.solo b{font-size:clamp(50px,6vw,64px);font-weight:900;color:var(--g);letter-spacing:-.05em;line-height:1;white-space:nowrap}
+.solo span{font-size:17px;font-weight:600}
+.solo span em{font-style:normal;color:var(--o);font-weight:800}
+@media(max-width:560px){.solo{padding:20px 22px;gap:16px}.solo span{font-size:15px}}
+/* know-how stepper */
+#know{height:420vh;padding:0;position:relative;background:var(--bg2)}
+.kstage{position:sticky;top:0;height:100vh;height:100svh;display:flex;align-items:center;overflow:hidden}
+.kin{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(30px,5vw,80px);align-items:center;width:100%}
+.kpic{position:relative;aspect-ratio:715/480;border-radius:28px;overflow:hidden;background:var(--line)}
+.kpic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .8s,transform 1.4s cubic-bezier(.2,.8,.2,1)}
+.kpic img.on{opacity:1;transform:none}
+.ktop{font-size:15px;font-weight:700;color:var(--sub)}
+.karts{display:grid;margin-top:18px}
+.karts article{grid-area:1/1;opacity:0;transform:translateY(24px);transition:opacity .6s,transform .8s cubic-bezier(.2,.8,.2,1);visibility:hidden}
+.karts article.on{opacity:1;transform:none;visibility:visible}
+.karts h2{font-size:clamp(28px,3.4vw,42px);margin-top:10px}
+.karts p{color:var(--sub);font-size:17px;margin:16px 0 0}
+.kbar{display:flex;gap:6px;margin-top:30px;max-width:320px}
+.kbar i{height:4px;flex:1;border-radius:2px;background:var(--line);transition:background .4s}
+.kbar i.on{background:var(--o)}
+@media(max-width:820px){.kin{grid-template-columns:minmax(0,1fr);gap:20px;padding-top:44px}.kpic{border-radius:22px}.karts p{font-size:16px;margin-top:12px}.kbar{margin-top:20px}}
 /* stores */
 .stores{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(36px,6vw,90px);align-items:start}
 .big{white-space:nowrap;font-size:clamp(110px,15vw,190px);font-weight:900;letter-spacing:-.06em;line-height:.9;color:var(--g)}
@@ -152,11 +221,8 @@ section{padding:clamp(90px,13vw,160px) 0}
 .chips.in span{opacity:1;transform:none}
 @media(max-width:820px){.stores{grid-template-columns:minmax(0,1fr)}}
 
-.interior{max-width:1200px;margin:0 auto 0;padding:0 22px clamp(90px,13vw,160px)}
-.interior img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:32px}
-.interior p{color:var(--sub);font-size:15px;margin:14px 4px 0}
 /* franchise */
-.win{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;margin-top:56px;background:var(--line);border-radius:28px;overflow:hidden}
+.win{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;margin-top:56px;background:var(--line);border-radius:28px;overflow:hidden}
 .win div{background:#fff;padding:30px 28px;display:flex;flex-direction:column;gap:4px}
 .win small{color:var(--o);font-weight:800;font-size:14px}
 .win b{display:block;font-size:clamp(40px,5vw,60px);font-weight:900;letter-spacing:-.05em;line-height:1.1;color:var(--g);white-space:nowrap}
@@ -284,11 +350,26 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
 <main>
 <section id="brand">
   <div class="wrap">
-    <div class="head rv"><div class="en">WHY HARU POKE</div><h2>건강식 브랜드를 넘어,<br>오래 가는 가게를 만듭니다</h2><p>유행처럼 왔다 가는 아이템이 아니라, 매일 찾는 한 끼가 되도록. 점주가 오래 운영할 수 있는 구조까지 함께 만들었습니다.</p></div>
-    <div class="pillars rv d1">
-      <div><b>높은 테이블 단가</b><span>한 끼 식사형 메뉴라 객단가가 높고, 배달과 포장에 강합니다.</span></div>
-      <div><b>유행 타지 않는 아이템</b><span>꾸준히 늘어나는 건강식 수요와 함께 갑니다.</span></div>
-      <div><b>낮은 창업 비용</b><span>본사 마진을 낮춰 점주의 초기 부담을 줄였습니다.</span></div>
+    <div class="head rv"><div class="en">SINCERITY + HABIT = HARU POKE</div><h2>진심을 담고,<br>습관을 전합니다</h2><p>유행처럼 왔다 가는 아이템이 아니라, 매일 찾는 한 끼가 되도록. 점주가 오래 운영할 수 있는 구조까지 함께 만들었습니다.</p></div>
+    <div class="pillars ph rv d1">
+      <div><img src="img/why/w2.webp" alt="여러 가지 하루포케 메뉴" loading="lazy"><p><b>높은 테이블 단가</b><span>한 끼 식사형 메뉴라 객단가가 높고 재구매율이 좋습니다. 배달과 포장에도 강합니다.</span></p></div>
+      <div><img src="img/why/w3.webp" alt="우삼겹, 새우, 연어 토핑" loading="lazy"><p><b>유행 타지 않는 아이템</b><span>다이어트, 헬스, 웰빙 수요와 함께 건강식 시장은 계속 커지고 있습니다.</span></p></div>
+      <div><img src="img/why/w4.webp" alt="하루포케 매장 외관 그림" loading="lazy"><p><b>낮은 창업 비용</b><span>본사 마진을 내려놓아 초기 부담은 낮게, 투자 회수는 빠르게 했습니다.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="bias" style="background:var(--bg2)">
+  <div class="wrap split rev">
+    <div class="pic rv"><img src="img/bowl40.webp" alt="토핑을 가득 올린 연어 포케" loading="lazy"></div>
+    <div class="rv d1">
+      <div class="en">NO MORE BIAS</div>
+      <h2 class="sh" style="margin-top:14px">다이어트식은 맛없다는<br>편견을 깨다</h2>
+      <div class="plus"><b>40<i>%</i></b><span>타사 대비 토핑 증량</span></div>
+      <div class="figs">
+        <div><b>맛</b><span>3년간 실제 주문과 재구매로<br>검증된 맛만 남겼습니다</span></div>
+        <div><b>양</b><span>배부름보다 중요한 건<br>다시 찾게 만드는 만족도</span></div>
+      </div>
     </div>
   </div>
 </section>
@@ -299,18 +380,29 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
     <div class="tabs rv d1" role="tablist" id="tabs"></div>
     <div id="menuBody"></div>
   </div>
+  <div class="gal posters rv" id="gpost"><img src="img/poster/p11.webp" alt="하루포케 메뉴 포스터" loading="lazy"><img src="img/poster/p12.webp" alt="하루포케 메뉴 포스터" loading="lazy"><img src="img/poster/p13.webp" alt="하루포케 메뉴 포스터" loading="lazy"><img src="img/poster/p14.webp" alt="하루포케 메뉴 포스터" loading="lazy"><img src="img/poster/p15.webp" alt="하루포케 메뉴 포스터" loading="lazy"></div>
+  <div class="wrap galnav"><span>매장 포스터와 홍보물도 본사가 만들어 드려요</span><div><button type="button" data-gal="gpost" data-d="-1" aria-label="이전">&larr;</button><button type="button" data-gal="gpost" data-d="1" aria-label="다음">&rarr;</button></div></div>
+</section>
+
+<section id="review" style="padding-top:0">
+  <div class="wrap">
+    <div class="head rv"><div class="en">REVIEW</div><h2>매일 먹어도<br>질리지 않아요</h2><p>하루포케 매장을 찾은 고객들의 이야기입니다.</p></div>
+    <div class="wide rv d1"><img src="img/spread.webp" alt="테이블에 차려진 하루포케 메뉴" loading="lazy"></div>
+    <div class="quotes rv d2"><q>혼밥하기에도 딱 좋아요</q><q>포장해서 집에서 먹기에도 좋아요</q><q>토핑이 푸짐해서 배불러요!</q></div>
+  </div>
 </section>
 
 <section id="fresh" style="background:var(--bg2)">
   <div class="wrap split">
     <div class="pic rv"><img id="freshImg" src="img/farm.webp" alt="스마트팜에서 자라는 채소" loading="lazy"></div>
     <div class="rv d1">
-      <div class="en">FRESH</div>
+      <div class="en">FRESH SMART</div>
       <h2 class="sh" style="margin-top:14px">채소는 밭에서,<br>가격은 1년 내내 그대로</h2>
       <p style="color:var(--sub);font-size:18px;margin:18px 0 0">스마트팜과 1년 고정 가격으로 계약해 시세가 출렁여도 원가가 흔들리지 않습니다.</p>
       <div class="figs">
         <div><b>1년</b><span>고정 가격 스마트팜 계약</span></div>
         <div><b>주 6회</b><span>전국 매장 공급</span></div>
+        <div><b>사계절</b><span>계절·날씨에 흔들리지 않는 신선도</span></div>
         <div><b>무농약</b><span>재배 채소 사용</span></div>
       </div>
     </div>
@@ -326,20 +418,40 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
       <div><b>토핑 담기</b><span>손질된 재료를 순서대로</span></div>
       <div><b>소스 올리고 완성</b><span>바로 홀·배달·포장으로</span></div>
     </div>
-    <div class="ways rv d3"><span>홀</span><span>배달</span><span>포장</span><span>도시락 단체 주문</span></div>
+    <div class="sub head rv"><h2 class="sh">운영은 더 쉽게,<br>매출은 더 빠르게</h2></div>
+    <div class="cells rv d1"><div><b>누가 해도 같은 맛</b><span>정량과 순서가 정해져 있어 퀄리티가 일정합니다</span></div><div><b>빠른 회전율</b><span>짧은 조리 시간이 곧 매출이 됩니다</span></div><div><b>손질은 최소로</b><span>복잡한 손질이 없어 노동 강도가 낮습니다</span></div></div>
+    <div class="sub head rv"><div class="en">4 WAY</div><h2 class="sh" style="margin-top:14px">한 매장에서<br>네 갈래로 팔립니다</h2></div>
+    <div class="cells c4 rv d1" style="--c:4"><div><span class="en">HALL</span><b>홀</b><span>편안한 매장에서 단골을 만듭니다</span></div><div><span class="en">DELIVERY</span><b>배달</b><span>배달앱으로 꾸준히 주문이 들어옵니다</span></div><div><span class="en">TAKE-OUT</span><b>포장</b><span>빠른 포장으로 회전율을 높입니다</span></div><div><span class="en">LUNCHBOX</span><b>도시락</b><span>직장인·학생 단체 주문으로 추가 매출</span></div></div>
     <div class="cookrow rv"><img src="img/cook1.webp" alt="밥을 그릇에 담는 모습" loading="lazy"><img src="img/cook2.webp" alt="토핑을 올린 포케" loading="lazy"></div>
   </div>
 </section>
 
 <section id="profit" style="background:#fff">
   <div class="wrap">
-    <div class="head rv"><div class="en">PROFIT</div><h2>월 매출 4,800만 원일 때<br>남는 돈</h2><p>공식 손익 예시를 그대로 옮겼습니다. 배달 수수료까지 모두 뺀 뒤의 영업이익입니다.</p></div>
-    <div class="pl rv d1">
-      <div class="plbar" id="plbar"></div>
-      <div class="legend" id="legend"></div>
+    <div class="head rv"><div class="en">REAL SALES</div><h2>말뿐인 브랜드가<br>아닙니다</h2><p>수원아주대점의 실제 월 매출입니다. 점주의 경험으로 증명된 숫자예요.</p></div>
+    <div class="sales rv d1">
+      <div><small>11월</small><b>5,635<i>만 원</i></b><span>56,349,876원</span></div>
+      <div><small>12월</small><b>5,372<i>만 원</i></b><span>53,720,440원</span></div>
+      <div><small>1월</small><b>4,977<i>만 원</i></b><span>49,774,980원</span></div>
     </div>
-    <div class="margin rv d2"><b id="mg">0%</b><span>영업이익률 · 월 1,271만 원</span></div>
-    <p class="note">하루포케 공식 사이트의 손익 예시, VAT 별도. 매장 상황에 따라 달라질 수 있습니다.</p>
+    <div class="sub head rv"><div class="en">PROFIT</div><h2 style="margin-top:14px">월 매출 4,800만 원일 때<br>남는 돈</h2></div>
+    <div class="margin rv d1" style="margin-top:28px"><b id="mg">0%</b><span>영업이익률 · 월 1,271만 원</span></div>
+    <div class="pnl rv d2" id="pnl"></div>
+    <div class="solo rv"><b>1인</b><span>일 매출 150만 원까지 점주 혼자 운영할 수 있어요. <em>직원 채용 부담 ZERO</em></span></div>
+    <p class="note">공식 손익 예시, VAT 별도. 매장 운영 환경과 상권에 따라 달라질 수 있습니다.</p>
+  </div>
+</section>
+
+<section id="know" aria-label="하루포케 노하우 4가지">
+  <div class="kstage">
+    <div class="wrap kin">
+      <div class="kpic"><img src="img/know/k1.webp" alt="연어 포케" class="on"><img src="img/know/k2.webp" alt="하루포케 메뉴가 차려진 테이블"><img src="img/know/k3.webp" alt="덮밥, 음료, 타코"><img src="img/know/k4.webp" alt="하루포케 매장 내부"></div>
+      <div>
+        <div class="ktop">하루포케만의 노하우 4가지</div>
+        <div class="karts"><article class="on"><div class="en">KNOW-HOW 01</div><h2>3년간 고객이 선택한,<br>끝까지 남은 메뉴</h2><p>수백 번의 테스트보다 실제 주문과 재구매로 검증했습니다. 고객이 다시 찾은 메뉴만 남겼습니다.</p></article><article><div class="en">KNOW-HOW 02</div><h2>가맹이 늘수록<br>점주에게 돌아가는 구조</h2><p>명문 체대 출신, 피트니스 대회 수상 경력의 대표가 직접 설계하고 3년간 검증했습니다.</p></article><article><div class="en">KNOW-HOW 03</div><h2>오픈이 끝이 아닌,<br>본사의 밀착 관리</h2><p>고객 니즈와 판매 데이터로 메뉴를 다듬고 신메뉴를 개발합니다. 빠르게 바뀌는 시장에 맞춰 함께 운영합니다.</p></article><article><div class="en">KNOW-HOW 04</div><h2>얼굴을 숨기지 않는<br>책임 경영</h2><p>체대 출신과 경찰 공무원 출신, 두 대표가 실명을 걸고 점주와 직접 소통합니다. 사업은 결국 사람이 하는 일이니까요.</p></article></div>
+        <div class="kbar"><i class="on"></i><i></i><i></i><i></i></div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -354,14 +466,19 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
   </div>
 </section>
 
-<div class="interior rv"><img src="img/interior.webp" alt="하루포케 매장 인테리어" loading="lazy"><p>하루포케 표준 인테리어. 초록 타일과 밝은 원목으로 어느 동네에서나 같은 하루포케를 만듭니다.</p></div>
+<section id="interior" style="padding-top:0">
+  <div class="wrap"><div class="head rv"><div class="en">INTERIOR</div><h2>편안함까지 담은<br>하루포케 인테리어</h2><p>깔끔하고 모던한 디자인이라 혼자 온 손님도 편하게 머뭅니다.</p></div></div>
+  <div class="gal rv d1" id="ginter"><img src="img/interior.webp" alt="하루포케 매장 인테리어" loading="lazy"><img src="img/inter/i05.webp" alt="하루포케 매장 인테리어" loading="lazy"><img src="img/inter/i06.webp" alt="하루포케 매장 인테리어" loading="lazy"><img src="img/inter/i08.webp" alt="하루포케 매장 인테리어" loading="lazy"><img src="img/inter/i09.webp" alt="하루포케 매장 인테리어" loading="lazy"></div>
+  <div class="wrap galnav"><span>옆으로 넘겨 보세요</span><div><button type="button" data-gal="ginter" data-d="-1" aria-label="이전">&larr;</button><button type="button" data-gal="ginter" data-d="1" aria-label="다음">&rarr;</button></div></div>
+</section>
 <section id="franchise" style="background:var(--bg2)">
   <div class="wrap">
-    <div class="head rv"><div class="en">FRANCHISE</div><h2>적게 들이고,<br>빨리 돌려받으세요</h2><p>가맹비와 보증금, 오픈 마케팅비는 본사가 덜어 드립니다. 남은 비용은 무이자로 나눠 내세요.</p></div>
+    <div class="head rv"><div class="en">FRANCHISE</div><h2>적게 들이고,<br>빨리 돌려받으세요</h2><p>가맹비와 보증금, 오픈 마케팅비는 본사가 덜어 드립니다. 남은 비용은 무이자로 나눠 내고, 세무기장도 1년간 맡겨 주세요.</p></div>
     <div class="win rv d1">
       <div><small>창업비 회수</small><b>약 4<i>개월</i></b><span>월 영업이익 1,271만 원 기준 단순 계산</span></div>
       <div><small>본사 지원·면제</small><b>최대 1,800<i>만 원</i></b><span>가맹비·보증금·오픈 마케팅비</span></div>
       <div><small>무이자 할부</small><b>최대 36<i>개월</i></b><span>세부 조건은 창업 상담 때 안내</span></div>
+      <div><small>세무기장</small><b>1<i>년 무료</i></b><span>간이사업자 대상</span></div>
     </div>
     <div class="ctable rv">
       <div class="ch"><span>항목</span><span>비용</span><span>하루포케 혜택</span></div>
@@ -418,7 +535,7 @@ gf.addEventListener('submit',async e=>{e.preventDefault();let h='';try{h=await s
   else{err.textContent='비밀번호가 맞지 않아요';gf.classList.remove('shake');void gf.offsetWidth;gf.classList.add('shake');pw.select()}});
 }
 /* ---------- keep headline lines whole ---------- */
-const fitEls=[...document.querySelectorAll('h2,.big,.margin b,.clock,.win b')];
+const fitEls=[...document.querySelectorAll('h2,.big,.margin b,.clock,.win b,.sales b,.plus b,.solo b')];
 fitEls.forEach(h=>{if(h.tagName==='H2'&&!h.id)h.innerHTML=h.innerHTML.split(/<br\s*\/?>/).map(x=>`<span class="ln">${x}</span>`).join('')});
 function fit(){fitEls.forEach(h=>{h.style.fontSize='';h.style.whiteSpace=h.tagName==='H2'?'':'nowrap';const w=h.clientWidth;if(!w)return;let sw=h.scrollWidth;if(h.tagName==='H2'){sw=Math.max(...[...h.querySelectorAll('.ln')].map(l=>l.scrollWidth),0)}if(sw>w+1){const fs=parseFloat(getComputedStyle(h).fontSize);h.style.fontSize=(fs*w/sw*.98).toFixed(1)+'px'}})}
 fit();document.fonts?.ready.then(fit);addEventListener('resize',fit);
@@ -489,18 +606,25 @@ tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)retur
 show('포케');
 addEventListener('load',()=>Object.values(M).flat().forEach(x=>{const i=new Image();i.src=`img/menu/${x[2]}.webp`}));
 
-/* ---------- P&L ---------- */
-const PL=[['원가',33.2,'#C9BFA8'],['배달비·수수료',25.0,'#A9B5AD'],['임대료',5.2,'#D8CDB6'],['인건비',5.0,'#BFC8C1'],['공과금',5.0,'#E2D9C6'],['영업이익',26.5,'#D9481C']];
-$('plbar').innerHTML=PL.map(x=>`<i style="background:${x[2]}" data-w="${x[1]}"></i>`).join('');
-$('legend').innerHTML=PL.map(x=>`<div><i style="background:${x[2]}"></i>${x[0]} <b>${x[1].toFixed(1)}%</b></div>`).join('');
+/* ---------- P&L (공식 손익 예시, 만 원 단위 반올림) ---------- */
+const man=n=>n.toLocaleString('ko-KR');
+const PL=[['매출액',4800,'100%'],['원가',1595,'33.2%'],['인건비',242,'5.0%'],['임대료',250,'5.2%'],['공과금',242,'5.0%'],['배달비·수수료',1200,'25.0%']];
+$('pnl').innerHTML=PL.map(x=>`<div><span>${x[0]}</span><em>${man(x[1])}<i>만 원</i></em><small>${x[2]}</small></div>`).join('')+`<div class="res"><span>영업이익</span><em>1,271<i>만 원</i></em><small>26.5%</small></div>`;
+
+/* ---------- know-how stepper ---------- */
+const kn=$('know'),kim=[...kn.querySelectorAll('.kpic img')],ka=[...kn.querySelectorAll('.karts article')],kb=[...kn.querySelectorAll('.kbar i')];let ki=0;
+function know_(){const r=kn.getBoundingClientRect(),H=kn.offsetHeight-innerHeight;if(r.bottom<0||r.top>innerHeight)return;const i=Math.min(3,Math.floor(cl(-r.top/H)*4));if(i===ki)return;ki=i;kim.forEach((e,j)=>e.classList.toggle('on',j===i));ka.forEach((e,j)=>e.classList.toggle('on',j===i));kb.forEach((e,j)=>e.classList.toggle('on',j<=i))}
+addEventListener('scroll',know_,{passive:true});
+
+/* ---------- galleries ---------- */
+document.querySelectorAll('[data-gal]').forEach(b=>b.addEventListener('click',()=>{const g=$(b.dataset.gal);g.scrollBy({left:(g.firstElementChild.offsetWidth+14)*(+b.dataset.d),behavior:reduce?'auto':'smooth'})}));
 
 /* ---------- stores (공식 공지 이미지 기준 50곳) ---------- */
 const S='안서점 쌍용점 순천향대점 한경대점 오산대역점 하남미사점 천안두정점 인천논곡점 동탄라스플로레스점 천안성환점 용인기흥점 신촌이대점 평택용죽점 청담점 송파NC백화점점 용인역북점 안성중앙대점 수원아주대점 수원망포점 과천1호점 청주율량점 호원점 용현민락점 서산예천점 청주테크노폴리스점 울산화정점 대구남산대신점 고덕자이점 인덕원점 광주효천지구점 용인김량장점 별가람역점 고양향동점 남위례역점 쌍촌점 거제중곡점 수원호매실점 전북고창점 광주운남점 춘천강북점 경북구미점 건대본점 아산월천점 대구침산점 용인신갈점 대구달서구점 제주대정점 제주외도점 제주삼화점 대전은행점'.split(' ');
 $('chips').innerHTML=S.map((s,i)=>`<span style="transition-delay:${(i*.015).toFixed(3)}s">${s}</span>`).join('');
 
 /* ---------- cost ---------- */
-const C=[['가맹비',1000,'면제','30호점 이후·우리 동네 1호점 면제'],['교육비',500,'','샵인샵은 200만 원',1],['보증금',500,'면제','30호점 이후·우리 동네 1호점 면제'],['인테리어',2500,'','평당 170만 원, 15평 기준'],['간판',500,'','직접 시공해도 됩니다'],['주방기기·집기',1300,''],['초도물품',250,''],['오픈 마케팅',300,'전액','본사가 전액 지원']];
-const man=n=>n.toLocaleString('ko-KR');
+const C=[['가맹비',1000,'면제','30호점 이후·우리 동네 1호점 면제'],['교육비',500,'','샵인샵은 200만 원',1],['보증금',500,'면제','30호점 이후·우리 동네 1호점 면제'],['인테리어',2500,'','평당 170만 원, 15평 기준'],['간판',500,'','직접 시공해도 됩니다'],['주방기기·집기',1300,''],['초도물품',250,''],['오픈 마케팅',300,'전액','배달앱 광고·수수료·쿠폰 지원']];
 $('cost').innerHTML=C.map(c=>`<div class="crow"><span>${c[0]}</span>${c[2]?`<em class="free"><s>${man(c[1])}만</s>0<i>원</i></em>`:`<em>${man(c[1])}<i>만 원</i></em>`}<small class="${c[2]||c[4]?'hl':''}">${c[3]||''}</small></div>`).join('');
 const ST=[['상담·조건 확인','예산과 희망 지역 상담'],['상권 분석','점포 개발까지 본사가'],['인테리어 공사','하루포케 표준 디자인'],['점주 교육','공사와 동시에 진행'],['오픈','오픈 마케팅 지원']];
 $('steps').innerHTML=ST.map(s=>`<div><b>${s[0]}</b><span>${s[1]}</span></div>`).join('');
@@ -510,7 +634,6 @@ function count(el,to,suffix,dur){const t0=performance.now();const f=n=>{const k=
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;t.classList.add('in');io.unobserve(t);
   if(t.contains($('cnt')))count($('cnt'),50,'',1600);
   if(t.contains($('mg')))count($('mg'),26.5,'%',1600);
-  if(t.contains($('plbar')))t.querySelectorAll('#plbar i').forEach(i=>i.style.width=i.dataset.w+'%');
   if(t.id==='chips')t.classList.add('in');
   if(t.contains($('clock'))){count($('clock'),60,'',2200)}
   if(t.id==='flow'){[...t.children].forEach((d,i)=>setTimeout(()=>d.classList.add('on'),reduce?0:500+i*650))}
